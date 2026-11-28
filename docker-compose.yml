@@ -1,0 +1,11 @@
+services:
+  bol:
+    build: .
+    container_name: bol-voice-healthcare
+    ports:
+      - "3200:3200"
+    environment:
+      - NODE_ENV=production
+      - PORT=3200
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    restart: unless-stopped

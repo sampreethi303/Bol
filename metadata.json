@@ -1,0 +1,6 @@
+{
+  "name": "Bol",
+  "description": "Healthcare access through conversation, not applications. Multilingual voice-first doctor finder and appointment booking for rural and semi-urban India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
