@@ -25,7 +25,7 @@ npm run dev
 
 Then open `http://localhost:3200`.
 
-## Optional Environment Variables
+## Environment Variables
 
 See `.env.example`. To enable optional server-side Gemini AI conversations (both locally and in Docker Compose), create a `.env` file alongside `docker-compose.yml`:
 
